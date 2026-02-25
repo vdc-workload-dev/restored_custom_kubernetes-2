@@ -1,8 +1,14 @@
-# Kubernetes (K8s)
+# custom_kubernetes - Kubernetes Template Repository
 
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/569/badge)](https://bestpractices.coreinfrastructure.org/projects/569) [![Go Report Card](https://goreportcard.com/badge/github.com/kubernetes/kubernetes)](https://goreportcard.com/report/github.com/kubernetes/kubernetes) ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/kubernetes/kubernetes?sort=semver)
 
 <img src="https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png" width="100">
+
+----
+
+> **This repository is a [GitHub template repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository).**
+> Use it to quickly bootstrap new Kubernetes-based projects.
+> Click **"Use this template"** on the repository's GitHub page to create a new repository pre-populated with this structure.
 
 ----
 
